@@ -14,7 +14,7 @@ dependencies = [
     "scikit-learn",
     "seaborn",
     "keras-preprocessing",
-    "tensorflow[and-cuda]",
+    "tensorflow-cuda13[and-cuda]>=2.22.0",
     "tabulate",
     "ipywidgets",
     "tensorflow-hub",
