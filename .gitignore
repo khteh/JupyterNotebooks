@@ -4,3 +4,5 @@
 **/__pycache__/
 **/logs/
 **/.~lock*
+# Trained dog-breed models: keep out of git and LFS
+ZTM/models/*.keras
